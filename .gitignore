@@ -1,3 +1,6 @@
 node_modules/
-dist/
-.vite/
+.next/
+.env*
+playwright-report/
+test-results/
+*.tsbuildinfo
